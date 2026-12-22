@@ -1,0 +1,28 @@
+Arisconn Buy, a leading retail client provides online shopping services to its customers across globe. Every sale transaction is maintained as a record in an RDBMS Table of an RDBMS server. Arisconn Buy's current ETL solutions incurs high cost with reduced performance. Arisconn Buy decides to migrate the data from the existing RDBMS systems to HDFS of an AWS EMR cluster for data analysis through Sqoop.
+
+Below is the MySQL table data holding the transaction information
+
+Sales Table:
+
+Schema - customerID,customerName,email,DOP,productID,productName,price
+
+101,jai,j@j.com,1-aug-2016,1,iphone,65000
+101,jai,j@j.com,1-aug-2016,2,ipad,35000
+101,jai,j@j.com,1-aug-2016,3,Samsung S5,34000
+101,jai,j@j.com,1-aug-2016,3,Samsung S6,44000
+101,jai,j@j.com,1-aug-2016,3,Samsung S7,54000
+101,jai,j@j.com,1-aug-2016,3,Samsung Gear,5000
+102,jack,jc@j.com,1-aug-2016,1,iphone,65000
+102,jack,jc@j.com,1-aug-2016,2,ipad,35000
+102,jack,jc@j.com,1-aug-2016,3,Samsung S5,34000
+102,jack,jc@j.com,1-aug-2016,3,Samsung S6,44000
+102,jack,jc@j.com,1-aug-2016,3,Samsung S7,54000
+102,jack,jc@j.com,1-aug-2016,3,Samsung Gear,5000
+103,james,jm@j.com,1-aug-2016,1,iphone,65000
+103,james,jm@j.com,1-aug-2016,2,ipad,35000
+
+1. Create a 3 node EMR cluster with sqoop configured in it
+2. Create an RDS instance with mysql engine configured in it
+3. Create a mysql table with the above data
+4. Migrate the mysql table into HDFS using sqoop import
+

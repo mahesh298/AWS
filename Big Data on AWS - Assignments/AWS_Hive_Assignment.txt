@@ -1,0 +1,28 @@
+Weather Agency Inc. is a government agency involved in recording the temperature of all railway stations in India. There are 50 stations at 100 cities across country which leads to a total of 5000 stations. 
+Temperature gets recorded by weather devices fixed at each station every single min which leads to the creation of Big dataset over a period of time.
+
+Weather Agency needs to analyse the big dataset through Hive on AWS.
+
+Below is the sample of Weather dataset with schema as stationID_weather,date_weather,temperature_weather,climatic_condition
+
+1,20151201,20,heavyrain
+2,20151201,15,heavyrain
+3,20151201,16,heavyrain
+4,20151201,18,heavyrain
+5,20151201,22,moderaterain
+1,20151201,20,heavyrain
+2,20151201,15,heavyrain
+3,20151201,16,heavyrain
+4,20151201,18,heavyrain
+5,20151201,22,moderaterain
+1,20151203,20,heavyrain
+2,20151203,15,heavyrain
+3,20151203,16,heavyrain
+4,20151203,18,heavyrain
+5,20151203,22,moderaterain
+
+1. Create a 3 node AWS EMR cluster and SSH into master node
+2. Load the above dataset into a Hive table through Hive CLI and implement the below requirements
+	a. Compute the station which had the highest number of heavy rains
+	b. Compute the average temperature of each and every station
+	c. Compute the minimum temperature recorded at each station

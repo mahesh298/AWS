@@ -1,0 +1,35 @@
+World One Census data analysis:
+
+World One Census beaureau, a principal agency of  Global Federal statistical system is involved in performing data analytics against people's data like educational qualification, marital status, their economy etc across globe. This analysis would help them in finding statistical data about people like number of people under respective countries, their educational criteria, marital status along with other statistical info which further helps the agency to provide and enroll better employment opportunities to certain people and help them choose different job roles available in other parts of globe.
+
+Below is the sample of World One Census data: Census.tsv
+
+39	StateGov	BachelorDegree	Unmarried	Clerical	45	US	<=55K
+24	SelfEmplo	BachelorDegree	Married	Managerial	12	US	<=30K
+53	Private	HS	Divorcee	Cleaners	43	US	<=30K
+33	Private	Plus1	Married	Cleaners	43	US	<=35K
+58	Private	BachelorDegree	Married	Professor	42	Cuba	<=50K
+47	Private	MasterDegree	Married	Managerial	43	US	<=50K
+39	Private	9th	MarriedNoSpouse	ServicesOther	18	Jamaica	<=35K
+42	SelfEmplo	HS	Married	Managerial	45	US	>55K
+31	Private	Masters	Unmarried	Professor	43	US	>65K
+32	Private	BachelorDegree	Married	Managerial	42	US	>50K
+47	Private	OtherCollege	Married	Managerial	83	US	>45K
+40	StateGov	BachelorDegree	Married	Professor	43	India	>50K
+33	Private	BachelorDegree	Unmarried	Clerical	32	US	<=25K
+32	Private	AssocAcad	Unmarried	SalesExec	50	US	<=30K
+35	Private	Associate	Married	RepairCraft	42	Cuba	>50K
+44	Private	7to8	Married	Transport	43	Mexico	<=55K
+55	SelfEmplo	HS	Unmarried	FarmFishing	35	US	<=50K
+
+
+Schema - DisplayID,EmploymentType,EduQuali, MaritalStatus,JobType,WorkingHoursPerWeek,Country,Salary
+
+Below are the data analysis requirements of World One,
+
+1. Compute the total count of people living in every country
+2. Compute the total count of people per job type
+3. Compute the Avg Working hrs based on marital status
+
+Implement the above requirements by creating a 3 node EMR cluster and execute MapReduce jobs
+

@@ -1,0 +1,37 @@
+Arisconn Services is an outsourcing agency which provides services like analysing web trends, URL access with respect to customer's browsing patterns on the partnered websites. A leading IT firm has partnered with Arisconn and the firm wanted to analyse the top 5 URLs accessed by its employees.
+
+Below are the two datasets representing Employee info and URL access info:
+
+Users.txt
+
+Schema - Employee Name, Age
+
+jai	23
+sam	22
+cooper	40
+cob	24
+jack	15
+james	24
+
+Pages.txt
+
+Employee Name, URL
+
+jai	http://www.youtube.com
+sam	http://www.youtube.com
+cooper	http://www.youtube.com
+cob	http://www.youtube.com
+jack	http://www.youtube.com
+cob	http://www.infy.com
+jack	http://www.espn.com
+james	http://www.espn.com
+jack	http://www.espn.com
+
+1. Create a 3 node EMR cluster
+2. Load the above datasets into an HDFS path 
+3. Write a pig script and execute a Pig job to compute the below requirements
+	a. Compute the number of times http://www.infy.com is accessed
+	b. Compute the top 5 URL's hit on a single day
+
+
+

@@ -1,0 +1,64 @@
+232,Chennai,Airport,EA Mall,01-01-2019:13:00:00,prime,300
+542,Hyderabad,Gachbowli,Hyd SEZ,21-03-2018:11:00:00,XUV,600
+776,Hyderabad,Gachbowli,Ramoji Film city,15-11-2019:06:00:00,mini,400
+665,Delhi,Airport,pacific mall,15-11-2019:06:00:00,prime,300
+232,Chennai,Airport,EA Mall,01-01-2019:13:00:00,prime,250
+541,Hyderabad,Gachbowli,Hyd SEZ,21-03-2018:11:00:00,XUV,430
+777,Hyderabad,Gachbowli,Ramoji Film city,15-11-2019:06:00:00,mini,534
+664,Delhi,Airport,pacific mall,15-11-2019:06:00:00,prime,654
+231,Chennai,Airport,EA Mall,01-01-2019:13:00:00,prime,800
+543,Hyderabad,Gachbowli,Hyd SEZ,21-03-2018:11:00:00,XUV,300
+774,Hyderabad,Gachbowli,Ramoji Film city,15-11-2019:06:00:00,mini,222
+663,Delhi,Airport,pacific mall,15-11-2019:06:00:00,prime,314
+231,Chennai,Airport,EA Mall,01-01-2019:13:00:00,prime,345
+547,Hyderabad,Gachbowli,Hyd SEZ,21-03-2018:11:00:00,XUV,500
+778,Hyderabad,Gachbowli,Ramoji Film city,15-11-2019:06:00:00,mini,200
+655,Delhi,Airport,pacific mall,15-11-2019:06:00:00,prime,300
+232,Chennai,Airport,EA Mall,01-01-2019:13:00:00,prime,300
+542,Hyderabad,Gachbowli,Hyd SEZ,21-03-2018:11:00:00,XUV,600
+776,Hyderabad,Gachbowli,Ramoji Film city,15-11-2019:06:00:00,mini,400
+665,Delhi,Airport,pacific mall,15-11-2019:06:00:00,prime,300
+232,Chennai,Airport,EA Mall,01-01-2019:13:00:00,prime,250
+541,Hyderabad,Gachbowli,Hyd SEZ,21-03-2018:11:00:00,XUV,430
+777,Hyderabad,Gachbowli,Ramoji Film city,15-11-2019:06:00:00,mini,534
+664,Delhi,Airport,pacific mall,15-11-2019:06:00:00,prime,654
+231,Chennai,Airport,EA Mall,01-01-2019:13:00:00,prime,800
+543,Hyderabad,Gachbowli,Hyd SEZ,21-03-2018:11:00:00,XUV,300
+774,Hyderabad,Gachbowli,Ramoji Film city,15-11-2019:06:00:00,mini,222
+663,Delhi,Airport,pacific mall,15-11-2019:06:00:00,prime,314
+231,Chennai,Airport,EA Mall,01-01-2019:13:00:00,prime,345
+547,Hyderabad,Gachbowli,Hyd SEZ,21-03-2018:11:00:00,XUV,500
+778,Hyderabad,Gachbowli,Ramoji Film city,15-11-2019:06:00:00,mini,200
+655,Delhi,Airport,pacific mall,15-11-2019:06:00:00,prime,300
+232,Chennai,Airport,EA Mall,01-01-2019:13:00:00,prime,300
+542,Hyderabad,Gachbowli,Hyd SEZ,21-03-2018:11:00:00,XUV,600
+776,Hyderabad,Gachbowli,Ramoji Film city,15-11-2019:06:00:00,mini,400
+665,Delhi,Airport,pacific mall,15-11-2019:06:00:00,prime,300
+232,Chennai,Airport,EA Mall,01-01-2019:13:00:00,prime,250
+541,Hyderabad,Gachbowli,Hyd SEZ,21-03-2018:11:00:00,XUV,430
+777,Hyderabad,Gachbowli,Ramoji Film city,15-11-2019:06:00:00,mini,534
+664,Delhi,Airport,pacific mall,15-11-2019:06:00:00,prime,654
+231,Chennai,Airport,EA Mall,01-01-2019:13:00:00,prime,800
+543,Hyderabad,Gachbowli,Hyd SEZ,21-03-2018:11:00:00,XUV,300
+774,Hyderabad,Gachbowli,Ramoji Film city,15-11-2019:06:00:00,mini,222
+663,Delhi,Airport,pacific mall,15-11-2019:06:00:00,prime,314
+231,Chennai,Airport,EA Mall,01-01-2019:13:00:00,prime,345
+547,Hyderabad,Gachbowli,Hyd SEZ,21-03-2018:11:00:00,XUV,500
+778,Hyderabad,Gachbowli,Ramoji Film city,15-11-2019:06:00:00,mini,200
+655,Delhi,Airport,pacific mall,15-11-2019:06:00:00,prime,300
+232,Chennai,Airport,EA Mall,01-01-2019:13:00:00,prime,300
+542,Hyderabad,Gachbowli,Hyd SEZ,21-03-2018:11:00:00,XUV,600
+776,Hyderabad,Gachbowli,Ramoji Film city,15-11-2019:06:00:00,mini,400
+665,Delhi,Airport,pacific mall,15-11-2019:06:00:00,prime,300
+232,Chennai,Airport,EA Mall,01-01-2019:13:00:00,prime,250
+541,Hyderabad,Gachbowli,Hyd SEZ,21-03-2018:11:00:00,XUV,430
+777,Hyderabad,Gachbowli,Ramoji Film city,15-11-2019:06:00:00,mini,534
+664,Delhi,Airport,pacific mall,15-11-2019:06:00:00,prime,654
+231,Chennai,Airport,EA Mall,01-01-2019:13:00:00,prime,800
+543,Hyderabad,Gachbowli,Hyd SEZ,21-03-2018:11:00:00,XUV,300
+774,Hyderabad,Gachbowli,Ramoji Film city,15-11-2019:06:00:00,mini,222
+663,Delhi,Airport,pacific mall,15-11-2019:06:00:00,prime,314
+231,Chennai,Airport,EA Mall,01-01-2019:13:00:00,prime,345
+547,Hyderabad,Gachbowli,Hyd SEZ,21-03-2018:11:00:00,XUV,500
+778,Hyderabad,Gachbowli,Ramoji Film city,15-11-2019:06:00:00,mini,200
+655,Delhi,Airport,pacific mall,15-11-2019:06:00:00,prime,300

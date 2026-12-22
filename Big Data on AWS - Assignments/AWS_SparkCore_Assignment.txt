@@ -1,0 +1,27 @@
+Arisconn Cabs a rental service provider ins involved in providing rental car services across globe to customers. Arisconn needs to analyse and figure out insights like the places where cab services are required high on demand. Places where the customers travel to the most from other places etc.
+
+Below is the sample of Arisconn Cars Dataset:
+
+BookingID,City,From,To,DateTime,Class,fare
+
+232,Chennai,Airport,EA Mall,01-01-2019:13:00:00,prime,300
+542,Hyderabad,Gachbowli,Hyd SEZ,21-03-2018:11:00:00,XUV,600
+776,Hyderabad,Gachbowli,Ramoji Film city,15-11-2019:06:00:00,mini,400
+665,Delhi,Airport,pacific mall,15-11-2019:06:00:00,prime,300
+232,Chennai,Airport,EA Mall,01-01-2019:13:00:00,prime,250
+541,Hyderabad,Gachbowli,Hyd SEZ,21-03-2018:11:00:00,XUV,430
+777,Hyderabad,Gachbowli,Ramoji Film city,15-11-2019:06:00:00,mini,534
+664,Delhi,Airport,pacific mall,15-11-2019:06:00:00,prime,654
+231,Chennai,Airport,EA Mall,01-01-2019:13:00:00,prime,800
+543,Hyderabad,Gachbowli,Hyd SEZ,21-03-2018:11:00:00,XUV,300
+774,Hyderabad,Gachbowli,Ramoji Film city,15-11-2019:06:00:00,mini,222
+663,Delhi,Airport,pacific mall,15-11-2019:06:00:00,prime,314
+231,Chennai,Airport,EA Mall,01-01-2019:13:00:00,prime,345
+547,Hyderabad,Gachbowli,Hyd SEZ,21-03-2018:11:00:00,XUV,500
+778,Hyderabad,Gachbowli,Ramoji Film city,15-11-2019:06:00:00,mini,200
+655,Delhi,Airport,pacific mall,15-11-2019:06:00:00,prime,300
+
+1. Create a 3 node AWS EMR cluster
+2. Load the above dataset into an HDFS path and compute the below requirements using Spark core programming
+	a. Compute the number of trips at Chennai
+	b. Compute the number of trips to pacific mall at Delhi

@@ -1,0 +1,18 @@
+Sales Table Data in mysql:
+
+Schema - customerID,customerName,email,DOP,productID,productName,price
+
+101,jai,j@j.com,1-aug-2016,1,iphone,65000
+101,jai,j@j.com,1-aug-2016,2,ipad,35000
+101,jai,j@j.com,1-aug-2016,3,Samsung S5,34000
+101,jai,j@j.com,1-aug-2016,3,Samsung S6,44000
+101,jai,j@j.com,1-aug-2016,3,Samsung S7,54000
+101,jai,j@j.com,1-aug-2016,3,Samsung Gear,5000
+102,jack,jc@j.com,1-aug-2016,1,iphone,65000
+102,jack,jc@j.com,1-aug-2016,2,ipad,35000
+102,jack,jc@j.com,1-aug-2016,3,Samsung S5,34000
+102,jack,jc@j.com,1-aug-2016,3,Samsung S6,44000
+102,jack,jc@j.com,1-aug-2016,3,Samsung S7,54000
+102,jack,jc@j.com,1-aug-2016,3,Samsung Gear,5000
+103,james,jm@j.com,1-aug-2016,1,iphone,65000
+103,james,jm@j.com,1-aug-2016,2,ipad,35000
